@@ -486,7 +486,7 @@ MonoBehaviour:
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 256
   m_textAlignment: 65535
@@ -825,7 +825,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e2c5f63b30b05794f8639c964f3194d7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ExitInteractable
-  nextSceneName: Level2
+  nextSceneName: Level3
   loadByBuildIndexInstead: 0
   playerTag: Player
   interactOnTouch: 0
@@ -1981,7 +1981,7 @@ GameObject:
   - component: {fileID: 791566263}
   - component: {fileID: 791566262}
   m_Layer: 5
-  m_Name: Skip
+  m_Name: Next
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2004,7 +2004,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 726, y: -418}
+  m_AnchoredPosition: {x: 989, y: -594.5}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &791566262
@@ -2102,6 +2102,7 @@ GameObject:
   - component: {fileID: 794235152}
   - component: {fileID: 794235151}
   - component: {fileID: 794235155}
+  - component: {fileID: 794235156}
   m_Layer: 0
   m_Name: Capsule
   m_TagString: Untagged
@@ -2222,6 +2223,42 @@ MonoBehaviour:
   hideOnCollect: 1
   missionTracker: {fileID: 1968863329}
   optionalJumpscare: {fileID: 0}
+--- !u!114 &794235156
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 794235150}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2dc0192fc46b8c8488cf9f0a4972a36f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StoryTriggerZone
+  storyPopup: {fileID: 1665461724}
+  startingFullScreenImage: {fileID: 0}
+  storyBeats:
+  - text: 
+    fullScreenSprite: {fileID: 0}
+  - text: 
+    fullScreenSprite: {fileID: 0}
+  - text: 
+    fullScreenSprite: {fileID: 0}
+  - text: 
+    fullScreenSprite: {fileID: 0}
+  - text: 
+    fullScreenSprite: {fileID: 0}
+  - text: 
+    fullScreenSprite: {fileID: 0}
+  - text: 
+    fullScreenSprite: {fileID: 0}
+  - text: 
+    fullScreenSprite: {fileID: 0}
+  - text: 
+    fullScreenSprite: {fileID: 0}
+  - text: 
+    fullScreenSprite: {fileID: 0}
+  triggerOnce: 1
 --- !u!1 &816552929
 GameObject:
   m_ObjectHideFlags: 0
@@ -2435,7 +2472,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Skip
+  m_text: Next
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2921,7 +2958,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0, b: 0, a: 0.392}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.9137255}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -3095,6 +3132,7 @@ GameObject:
   - component: {fileID: 1665461722}
   - component: {fileID: 1665461721}
   - component: {fileID: 1665461720}
+  - component: {fileID: 1665461724}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -3178,11 +3216,11 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1300118582}
   - {fileID: 985857059}
   - {fileID: 607323953}
   - {fileID: 295563129}
   - {fileID: 1418602790}
+  - {fileID: 1300118582}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -3190,6 +3228,25 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &1665461724
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1665461719}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c206056275643d45820f55a7916d5d3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StoryPopupController
+  popupRoot: {fileID: 1300118581}
+  fullScreenArtwork: {fileID: 0}
+  storyText: {fileID: 152064663}
+  nextButton: {fileID: 791566262}
+  playerMovement: {fileID: 0}
+  unlockCursorWhileOpen: 1
+  allowAdvanceKeys: 1
 --- !u!1 &1724291675
 GameObject:
   m_ObjectHideFlags: 0
