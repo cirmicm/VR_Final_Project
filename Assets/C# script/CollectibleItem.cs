@@ -10,6 +10,7 @@ public class CollectibleItem : MonoBehaviour
 
     [Header("Optional Links")]
     public MissionTracker missionTracker;
+    public Elevator_Item_Unlock elevatorItemUnlock;
     public JumpscareOnTouch optionalJumpscare;
 
     private bool collected = false;
@@ -19,6 +20,11 @@ public class CollectibleItem : MonoBehaviour
         if (missionTracker == null)
         {
             missionTracker = FindAnyObjectByType<MissionTracker>();
+        }
+
+        if (elevatorItemUnlock == null)
+        {
+            elevatorItemUnlock = FindAnyObjectByType<Elevator_Item_Unlock>();
         }
 
         if (optionalJumpscare == null)
@@ -50,9 +56,14 @@ public class CollectibleItem : MonoBehaviour
         {
             missionTracker.CollectItem(itemName);
         }
+
+        if (elevatorItemUnlock != null)
+        {
+            elevatorItemUnlock.AddItem(1);
+        }
         else
         {
-            Debug.LogWarning("MissionTracker not found in scene.");
+            Debug.LogWarning("Elevator_Item_Unlock not found in scene.");
         }
 
         if (optionalJumpscare != null)
